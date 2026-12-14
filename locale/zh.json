@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "多窗口",
+    "description": "把任意会话放进独立的原生窗口，并从左侧栏面板统一管理已打开的窗口。",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,14 @@
+# Editor and OS noise
+.DS_Store
+Thumbs.db
+*.swp
+
+# Nothing in this package is built, and nothing here is installed
+node_modules/
+package-lock.json
+pnpm-lock.yaml
+
+# Local scratch
+*.log
+.scratch/
+.tmp/

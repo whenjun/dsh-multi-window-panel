@@ -1,0 +1,10 @@
+# dsh-multi-window-panel
+#
+# Node half: serves the window routes under /api/multi-window-panel/* — it reads
+# the calling browser's authentication cookies, hand them to a separately spawned
+# Electron process, and reports the windows it owns.
+# Client half: the sidebar entry, its management page, and the Session context
+# menu row that asks the Node half to raise one window.
+- insert:
+    - id: multi-window-panel
+      name: dsh-multi-window-panel

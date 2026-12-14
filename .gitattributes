@@ -1,0 +1,3 @@
+# This package is plain JavaScript and text; keep one line ending in the repo
+# and on every platform so the published sources are byte-identical.
+* text=auto eol=lf

@@ -1,0 +1,65 @@
+{
+  "name": "dsh-multi-window-panel",
+  "version": "0.1.0",
+  "description": "Open any DSH conversation in its own native window, and manage every open window from one sidebar panel.",
+  "type": "module",
+  "main": "index.js",
+  "icon": "icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "window-main.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "window",
+    "multi-window",
+    "session",
+    "sidebar"
+  ],
+  "license": "MIT",
+  "author": "whenjun",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/whenjun/dsh-multi-window-panel.git"
+  },
+  "homepage": "https://github.com/whenjun/dsh-multi-window-panel#readme",
+  "bugs": {
+    "url": "https://github.com/whenjun/dsh-multi-window-panel/issues"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  }
+}

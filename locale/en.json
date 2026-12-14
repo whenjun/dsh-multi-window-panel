@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Windows",
+    "description": "Opens any conversation in its own native window and manages every open window from a sidebar panel.",
+    "detail": "docs/DETAIL.md"
+  }
+}

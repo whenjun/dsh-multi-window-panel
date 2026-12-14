@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Separate windows">
+  <title>Separate windows</title>
+  <rect x="3.5" y="5.5" width="19" height="14" rx="3" fill="none" stroke="#4176e6" stroke-width="2" stroke-opacity="0.55"/>
+  <rect x="13.5" y="15.5" width="19" height="16" rx="3" fill="#4176e6" fill-opacity="0.16" stroke="#4176e6" stroke-width="2"/>
+  <path d="M17.5 20.5h11" stroke="#4176e6" stroke-width="2" stroke-linecap="round"/>
+</svg>
